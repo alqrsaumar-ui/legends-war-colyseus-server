@@ -1,0 +1,30 @@
+{
+  "name": "legends-war-colyseus-server",
+  "version": "1.0.0",
+  "description": "Colyseus game server for Legends War multiplayer game",
+  "main": "lib/index.js",
+  "scripts": {
+    "start": "node lib/index.js",
+    "build": "tsc",
+    "dev": "ts-node src/index.ts",
+    "watch": "tsc --watch"
+  },
+  "keywords": ["colyseus", "game", "server", "legends-war"],
+  "author": "Amr",
+  "license": "MIT",
+  "dependencies": {
+    "colyseus": "^0.15.0",
+    "colyseus.js": "^0.15.0",
+    "express": "^4.18.2",
+    "cors": "^2.8.5"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "@types/express": "^4.17.17",
+    "typescript": "^5.0.0",
+    "ts-node": "^10.9.1"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}
